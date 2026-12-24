@@ -18,7 +18,7 @@
 
 - Create the environment and pin dependencies.
 - Obtain the data from the sources in [info.md](info.md), read the licence terms and record versions.
-- Note the known issues before modelling: A groceries transaction log and UCI Online Retail. Both need grouping rows into baskets.
+- Note the known issues before modelling: UCI Online Retail: invoices from a UK online gift retailer. Rows need grouping into baskets by invoice.
 - Fix the evaluation split and random seeds before training anything.
 
 ### Phase 1: Build baskets

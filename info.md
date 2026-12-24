@@ -19,9 +19,8 @@ Knowing which items are bought together informs layouts, bundles and simple reco
 
 ## Data
 
-A groceries transaction log and UCI Online Retail. Both need grouping rows into baskets.
+UCI Online Retail: invoices from a UK online gift retailer. Rows need grouping into baskets by invoice.
 
-- <https://www.kaggle.com/datasets/heeraldedhia/groceries-dataset>
 - <https://archive.ics.uci.edu/dataset/352/online+retail>
 
 ## Approach
